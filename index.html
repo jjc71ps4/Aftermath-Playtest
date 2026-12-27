@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-j6dZe/INkpNCz6kHUlBjr8lt/ad+XiclfPaJJFQFBMs='; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Aftermath · Private playtest</title>
+<style>
+:root{color-scheme:dark;--gold:#efc47d;--fg:#eceee4;--muted:#b5c1b9;--line:#38453f}
+*{box-sizing:border-box}body{margin:0;background:#101916;color:var(--fg);font-family:"Segoe UI",Arial,sans-serif}body:before{content:"";position:fixed;z-index:-2;inset:0;background:radial-gradient(70% 75% at 80% 40%,#2b3b31,transparent)}
+canvas{position:fixed;z-index:-1;inset:0;width:100%;height:100%;mask-image:linear-gradient(to right,transparent 5%,#0003 36%,#000 85%);pointer-events:none}
+.wrap{width:min(1160px,86vw);margin:auto;min-height:100svh;display:flex;flex-direction:column}header,footer{display:flex;align-items:center;justify-content:space-between;gap:18px}header{border-bottom:1px solid var(--line);padding:32px 0}footer{border-top:1px solid var(--line);padding:25px 0 34px}header,footer,.mono,dt,summary{font:600 12px/1.5 Consolas,"Courier New",monospace;letter-spacing:1.35px;text-transform:uppercase}
+.mono,dt{color:var(--gold)}.mark{display:flex;align-items:center;gap:14px}.sigil{width:33px;height:29px;fill:var(--gold)}.version,footer{color:var(--muted)}main{flex:1;display:flex;align-items:center;padding:clamp(56px,8vh,104px) 0}.main{width:min(100%,670px)}
+h1{font-family:"Arial Narrow","Segoe UI",sans-serif;letter-spacing:-.055em;line-height:.96;font-size:clamp(41px,8.2vw,106px);font-weight:850;margin:16px 0 26px}
+p{font-size:17px;line-height:1.6;max-width:530px;margin:0 0 25px;color:var(--muted)}p strong{color:var(--fg)}
+a{color:inherit}#download{display:inline-flex;align-items:center;gap:22px;border-radius:3px;padding:18px 24px;background:var(--gold);color:#141d18;text-decoration:none;font-weight:700;font-size:17px}
+#download:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:5px}#download:hover{background:#ffdb99}#download span{border-left:1px solid #856e49;padding-left:22px;font-weight:600;font-size:14px}
+#download svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2}
+dl{display:flex;flex-wrap:wrap;gap:20px 42px;margin:32px 0 26px}dd{margin:6px 0 0;font-size:18px;font-weight:600}dt{font-size:11px}
+summary{cursor:pointer;color:var(--muted);width:fit-content}details{max-width:580px}ol{padding-left:21px;font-size:15px;line-height:1.6;color:var(--muted)}li{margin:.55em 0}code{color:var(--fg);font-size:.95em}#digest{font-size:12px;display:block;overflow-wrap:anywhere;color:var(--muted);margin-top:15px}
+[hidden]{display:none!important}
+@media(max-width:650px){header,footer{font-size:10px;letter-spacing:1px;padding:22px 0}main{padding:55px 0}h1{font-size:12.75vw}p{font-size:16px}canvas{opacity:.34}dl{gap:18px 24px}dt{font-size:10px}dd{font-size:16px}#download{font-size:16px;gap:13px;padding:16px}#download span{padding-left:12px}footer{align-items:flex-start;flex-direction:column;gap:5px}}
+</style>
+</head>
+<body>
+<canvas aria-hidden="true"></canvas>
+<div class="wrap">
+<header><div class="mark"><svg class="sigil" viewBox="0 0 36 30" aria-hidden="true"><path d="M0 29 16 1h6L6 29zm11 0L24 6l3 6-10 17zm11 0 8-13 3 6-4 7z"/></svg> Private playtest</div><div class="version">Windows · x64</div></header>
+<main><div class="main">
+<div class="mono" id="notice">Playtest access</div>
+<h1>AFTERMATH</h1>
+<p id="message" role="status" aria-live="polite">Open the complete invitation link in a browser with JavaScript enabled.</p>
+<section id="ready" hidden>
+<a id="download" download="AftermathSetup.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg>Download installer<span>1.8 MB</span></a>
+<dl><div><dt>Retail EFT builds</dt><dd>49581 / 49322</dd></div><div><dt>Game files to download</dt><dd>Up to 8.2 GB</dd></div><div><dt>Free space</dt><dd>65 GiB</dd></div></dl>
+<details><summary>Installation instructions</summary>
+<ol>
+<li>Start your own retail Escape from Tarkov once. Close EFT and its launcher. Keep the original game installed.</li>
+<li>Open <code>AftermathSetup.exe</code>. Select your retail <code>EscapeFromTarkov.exe</code> and a new folder outside the game. Choose <strong>Install Aftermath</strong>.</li>
+<li>Setup downloads and verifies the patch, SPT 3.9.8 and mods. To resume an interrupted download, use the same destination. If the launcher needs .NET 8, setup downloads a portable copy from Microsoft.</li>
+<li>From the new folder, start <code>SPT.Server.exe</code>. Once it is ready, open <code>Aftermath.Launcher.exe</code> if present, otherwise <code>SPT.Launcher.exe</code>. Create your own profile.</li>
+</ol><code id="digest">Unsigned test build · SHA-256<br>fdbcb77f65fe5482b58ee2496af63994a050c8ddaefc54d7be3d838788f7af6f</code></details>
+</section>
+</div></main>
+<footer><span>Aftermath &nbsp; / &nbsp; Field test 01</span><span>Keep your invitation within the test group</span></footer>
+</div>
+<script>
+'use strict';
+const $=s=>document.querySelector(s);
+let attempt=0;
+async function unlock(){
+  const current=++attempt;
+  const k=location.hash.slice(1);
+  const download=$('#download');
+  $('#ready').hidden=true;
+  if(download.hasAttribute('href')){
+    URL.revokeObjectURL(download.href);
+    download.removeAttribute('href');
+  }
+  const info=$('#message');
+  if(!/^[a-zA-Z0-9_-]{43}$/.test(k)){
+    $('#notice').textContent='Invitation required';
+    info.textContent='Open the complete playtest link you received, including the part after the #. No account is needed.';
+    return;
+  }
+  if(!globalThis.crypto?.subtle){
+    info.textContent='Open the full invitation link in an up-to-date browser using HTTPS.';
+    return;
+  }
+  $('#notice').textContent='Checking invitation';
+  info.textContent='Preparing the Windows installer…';
+  try{
+    const raw=Uint8Array.from(atob(k.replace(/-/g,'+').replace(/_/g,'/')+'='),c=>c.charCodeAt(0));
+    const key=await crypto.subtle.importKey('raw',raw,{name:'AES-GCM'},false,['decrypt']);
+    const request=await fetch('./setup.bin?v=f35516b28f49b35b7c34',{cache:'no-store',credentials:'omit',redirect:'error'});
+    if(!request.ok)throw Error('transfer');
+    const data=new Uint8Array(await request.arrayBuffer());
+    const content=await crypto.subtle.decrypt({name:'AES-GCM',iv:data.slice(0,12),additionalData:new TextEncoder().encode('Aftermath-Installer-v1')},key,data.slice(12));
+    const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',content)),x=>x.toString(16).padStart(2,'0')).join('');
+    if(hash!=='fdbcb77f65fe5482b58ee2496af63994a050c8ddaefc54d7be3d838788f7af6f')throw Error('verification');
+    if(current!==attempt||location.hash.slice(1)!==k)return;
+    download.href=URL.createObjectURL(new Blob([content],{type:'application/octet-stream'}));
+    $('#notice').textContent='Playtest access confirmed';
+    info.textContent='Select your retail EFT installation and a new folder. Setup downloads the downgrade, SPT 3.9.8 and all playtest mods automatically.';
+    $('#ready').hidden=false;
+  }catch(e){
+    if(current!==attempt||location.hash.slice(1)!==k)return;
+    $('#notice').textContent='Installer unavailable';
+    info.textContent=e.name==='OperationError'?'This invitation could not unlock the installer. Check that you copied the entire link.':'The installer could not be verified. Check your connection and refresh this page.';
+  }
+}
+window.addEventListener('hashchange',unlock);
+unlock();
+function draw(){
+ const canvas=$('canvas'),x=canvas.getContext('2d'),w=innerWidth,h=innerHeight,d=Math.min(2,devicePixelRatio||1);
+ canvas.width=w*d;canvas.height=h*d;x.scale(d,d);
+ x.strokeStyle='#aec4aa15';x.lineWidth=.75;
+ for(let i=0;i<w;i+=58){x.beginPath();x.moveTo(i,0);x.lineTo(i,h);x.stroke()}
+ for(let i=0;i<h;i+=58){x.beginPath();x.moveTo(0,i);x.lineTo(w,i);x.stroke()}
+ const cx=.80*w,cy=.455*h;
+ x.save();x.translate(cx,cy);
+ for(let j=1;j<=68;j++){
+   let r=12*j+14;
+   x.strokeStyle=j%5?'#abbfa73d':'#bbccb369';x.lineWidth=j%5?.75:1.1;
+   x.beginPath();
+   for(let i=0;i<=360;i++){
+     let t=i*Math.PI/180,v=r*(1+.115*Math.sin(3*t+.75)+.060*Math.cos(5*t-.7)+.055*Math.sin(8*t+.002*r)) + 6*Math.sin(2*t+r/46)+3*Math.sin(12*t-r/45)+1.2*Math.cos(20*t+.008*r);
+     let a=v*Math.cos(t),b=v*Math.sin(t);
+     x.lineTo(.86*a+.23*b+.015*r,b*1.13-.25*a);
+   }x.closePath();x.stroke();
+ }
+ x.strokeStyle='#efc47da8';x.lineWidth=1.3;
+ x.beginPath();x.arc(0,0,14,0,Math.PI*2);x.stroke();
+ for(let j=0;j<4;j++){x.rotate(Math.PI/2);x.beginPath();x.moveTo(7,0);x.lineTo(24,0);x.stroke()}
+ x.fillStyle='#efc47d';x.beginPath();x.arc(0,0,2.5,0,Math.PI*2);x.fill();x.restore();
+}
+draw();window.addEventListener('resize',draw);
+</script>
+</body>
+</html>
